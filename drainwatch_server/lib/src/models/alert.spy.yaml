@@ -1,0 +1,22 @@
+### An inspection alert generated when visible condition signals deteriorate or warrant review.
+class: Alert
+table: alert
+fields:
+  drainPointId: int, relation(parent=drain_point)
+  observationId: int?
+  analysisId: int?
+  title: String
+  summary: String
+  severity: AlertSeverity
+  status: AlertStatus
+  reasonCode: String
+  isSimulated: bool
+  createdAt: DateTime
+  updatedAt: DateTime
+  resolvedAt: DateTime?
+  resolvedByUserId: String?
+indexes:
+  alert_drain_status_idx:
+    fields: drainPointId, status
+  alert_status_created_idx:
+    fields: status, createdAt

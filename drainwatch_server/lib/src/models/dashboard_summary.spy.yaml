@@ -1,0 +1,11 @@
+### Aggregated metrics and recent items for the Home Dashboard.
+class: DashboardSummary
+fields:
+  totalDrains: int
+  drainsNeedingInspection: int
+  openAlerts: int
+  totalObservations: int
+  simulatedDrainCount: int
+  recentDrains: List<DrainPoint>
+  recentChanges: List<DrainTimelineEntry>
+  nearbyDrains: List<DrainPoint>

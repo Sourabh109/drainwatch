@@ -1,0 +1,41 @@
+emailIdp:
+  - startOtpLogin:
+  - verifyOtpLoginCode:
+  - finishOtpLogin:
+  - finishOtpRegistration:
+  - login:
+  - startRegistration:
+  - verifyRegistrationCode:
+  - finishRegistration:
+  - startPasswordReset:
+  - verifyPasswordResetCode:
+  - finishPasswordReset:
+  - hasAccount:
+jwtRefresh:
+  - refreshAccessToken:
+alert:
+  - listAlerts:
+  - getAlertDetail:
+  - verifyAlert:
+  - resolveAlert:
+drain:
+  - getSystemStatus:
+  - seedDemoData:
+  - listDrains:
+  - getNearbyDrains:
+  - getDrainDetail:
+  - createDrainPoint:
+  - updateDrainPoint:
+  - getDashboardSummary:
+observation:
+  - submitObservation:
+  - getObservationHistory:
+  - getObservationPhotoUrl:
+  - getObservationPhotoBytes:
+userProfile:
+  - getOrCreateMyProfile:
+  - updateMyProfile:
+  - getMyStats:
+  - listMyVerifications:
+greeting:
+  - hello:

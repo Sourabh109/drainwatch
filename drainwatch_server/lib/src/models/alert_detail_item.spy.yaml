@@ -1,0 +1,7 @@
+### Enriched alert item with drain context, latest analysis, and verifications.
+class: AlertDetailItem
+fields:
+  alert: Alert
+  drainPoint: DrainPoint
+  latestAnalysis: AIAnalysis?
+  verifications: List<Verification>

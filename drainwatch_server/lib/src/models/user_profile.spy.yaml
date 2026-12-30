@@ -1,0 +1,16 @@
+### Application profile linked to a Serverpod Auth user identifier.
+class: UserProfile
+table: user_profile
+fields:
+  ### Matches session.authenticated.userIdentifier from Serverpod Auth.
+  authUserId: String
+  displayName: String
+  email: String?
+  role: UserRole
+  neighborhood: String?
+  createdAt: DateTime
+  updatedAt: DateTime
+indexes:
+  user_profile_auth_uid_idx:
+    fields: authUserId
+    unique: true

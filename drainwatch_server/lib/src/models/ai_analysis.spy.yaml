@@ -1,0 +1,35 @@
+### Structured visual condition analysis and historical comparison for an Observation.
+class: AIAnalysis
+table: ai_analysis
+fields:
+  observationId: int, relation(parent=observation)
+  drainPointId: int, relation(parent=drain_point)
+  previousObservationId: int?
+  ### e.g. "gemini-2.5-flash" or "dev-fallback" or "simulated-demo".
+  provider: String
+  modelVersion: String
+  isSimulated: bool
+  ### True when produced by the clearly labelled development fallback instead of live Gemini.
+  isFallbackAnalysis: bool
+  suitableForAnalysis: bool
+  debrisLevel: DebrisLevel
+  visibleWater: VisibleWaterLevel
+  blockageIndicators: List<String>
+  imageQuality: ImageQuality
+  confidence: double
+  uncertaintyNotes: String?
+  observations: List<String>
+  inspectionRecommended: bool
+  conditionTrend: ConditionTrend
+  comparisonSummary: String?
+  ### Documented visible-signal heuristic (0-100); NOT a flood probability prediction.
+  severityScore: int?
+  scoringBreakdown: String?
+  rawResponseJson: String?
+  createdAt: DateTime
+indexes:
+  ai_analysis_observation_idx:
+    fields: observationId
+    unique: true
+  ai_analysis_drain_created_idx:
+    fields: drainPointId, createdAt

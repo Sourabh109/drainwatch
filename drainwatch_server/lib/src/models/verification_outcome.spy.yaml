@@ -1,0 +1,8 @@
+enum: VerificationOutcome
+serialized: byName
+values:
+  - confirmedBlocked
+  - confirmedNeedsCleaning
+  - confirmedClear
+  - falsePositive
+  - unableToVerify

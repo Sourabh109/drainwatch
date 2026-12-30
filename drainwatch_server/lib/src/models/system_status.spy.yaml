@@ -1,0 +1,8 @@
+### Honest backend capability and configuration status exposed to the app.
+class: SystemStatus
+fields:
+  geminiConfigured: bool
+  aiProviderLabel: String
+  storageMode: String
+  serverVersion: String
+  totalSeededSimulatedDrains: int

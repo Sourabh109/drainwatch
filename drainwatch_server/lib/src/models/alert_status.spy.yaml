@@ -1,0 +1,8 @@
+enum: AlertStatus
+serialized: byName
+values:
+  - open
+  - underReview
+  - verified
+  - resolved
+  - dismissed

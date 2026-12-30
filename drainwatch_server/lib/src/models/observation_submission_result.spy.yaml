@@ -1,0 +1,8 @@
+### Result returned immediately after submitting a drain observation photograph.
+class: ObservationSubmissionResult
+fields:
+  observation: Observation
+  analysis: AIAnalysis
+  previousAnalysis: AIAnalysis?
+  generatedAlert: Alert?
+  updatedDrainPoint: DrainPoint

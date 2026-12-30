@@ -1,0 +1,7 @@
+### Authenticated user profile and contribution counts.
+class: UserStats
+fields:
+  profile: UserProfile
+  observationCount: int
+  verificationCount: int
+  drainsCreatedCount: int

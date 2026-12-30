@@ -1,0 +1,7 @@
+enum: DrainStatus
+serialized: byName
+values:
+  - clear
+  - monitor
+  - needsInspection
+  - unknown

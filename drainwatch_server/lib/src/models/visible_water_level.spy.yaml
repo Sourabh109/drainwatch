@@ -1,0 +1,8 @@
+enum: VisibleWaterLevel
+serialized: byName
+values:
+  - none
+  - damp
+  - shallow
+  - significant
+  - unknown

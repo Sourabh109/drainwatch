@@ -1,0 +1,20 @@
+### A timestamped photograph and location record for a specific DrainPoint.
+class: Observation
+table: observation
+fields:
+  drainPointId: int, relation(parent=drain_point)
+  observerUserId: String?
+  observerName: String?
+  photoStoragePath: String
+  photoContentType: String?
+  photoBytesSize: int?
+  latitude: double
+  longitude: double
+  userNotes: String?
+  capturedAt: DateTime
+  ### True only for clearly labelled simulated demonstration records.
+  isSimulated: bool
+  createdAt: DateTime
+indexes:
+  observation_drain_captured_idx:
+    fields: drainPointId, capturedAt

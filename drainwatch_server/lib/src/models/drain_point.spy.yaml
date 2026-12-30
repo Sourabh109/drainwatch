@@ -1,0 +1,28 @@
+### A monitored public roadside drain with its persistent digital history.
+class: DrainPoint
+table: drain_point
+fields:
+  code: String
+  name: String
+  description: String?
+  roadName: String?
+  locality: String?
+  latitude: double
+  longitude: double
+  currentStatus: DrainStatus
+  latestConditionTrend: ConditionTrend
+  observationCount: int
+  lastObservedAt: DateTime?
+  ### True only for clearly labelled simulated demonstration records.
+  isSimulated: bool
+  createdByUserId: String?
+  createdAt: DateTime
+  updatedAt: DateTime
+indexes:
+  drain_point_code_idx:
+    fields: code
+    unique: true
+  drain_point_coords_idx:
+    fields: latitude, longitude
+  drain_point_status_idx:
+    fields: currentStatus

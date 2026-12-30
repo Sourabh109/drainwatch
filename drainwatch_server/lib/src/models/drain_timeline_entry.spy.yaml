@@ -1,0 +1,5 @@
+### A paired Observation and its AIAnalysis for the Drain Memory timeline.
+class: DrainTimelineEntry
+fields:
+  observation: Observation
+  analysis: AIAnalysis?

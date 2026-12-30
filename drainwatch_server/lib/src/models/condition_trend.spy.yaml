@@ -1,0 +1,8 @@
+enum: ConditionTrend
+serialized: byName
+values:
+  - baseline
+  - improved
+  - unchanged
+  - deteriorated
+  - inconclusive

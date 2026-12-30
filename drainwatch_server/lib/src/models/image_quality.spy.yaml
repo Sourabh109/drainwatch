@@ -1,0 +1,7 @@
+enum: ImageQuality
+serialized: byName
+values:
+  - good
+  - acceptable
+  - poor
+  - unsuitable

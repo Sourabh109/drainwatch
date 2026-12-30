@@ -1,0 +1,9 @@
+enum: DebrisLevel
+serialized: byName
+values:
+  - none
+  - low
+  - moderate
+  - high
+  - severe
+  - unknown

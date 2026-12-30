@@ -1,0 +1,30 @@
+services:
+  # Development services
+  postgres:
+    image: ghcr.io/serverpod/postgres:16
+    ports:
+      - "8090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: drainwatch
+      POSTGRES_PASSWORD: "hTgoF9h9V-T615cyImFCEvsNQX0rbA2r"
+    volumes:
+      - drainwatch_data:/var/lib/postgresql/data
+
+
+  # Test services
+  postgres_test:
+    image: ghcr.io/serverpod/postgres:16
+    ports:
+      - "9090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: drainwatch_test
+      POSTGRES_PASSWORD: "1iE-InRXm4ZIWfAXOStpxgnchii9kgFO"
+    volumes:
+      - drainwatch_test_data:/var/lib/postgresql/data
+
+
+volumes:
+  drainwatch_data:
+  drainwatch_test_data:

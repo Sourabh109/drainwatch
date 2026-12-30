@@ -1,0 +1,7 @@
+### Complete detail bundle for a DrainPoint screen and timeline.
+class: DrainDetailBundle
+fields:
+  drainPoint: DrainPoint
+  timeline: List<DrainTimelineEntry>
+  alerts: List<Alert>
+  verifications: List<Verification>

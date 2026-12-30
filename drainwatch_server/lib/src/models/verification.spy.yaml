@@ -1,0 +1,17 @@
+### Human verification record submitted against an inspection alert.
+class: Verification
+table: verification
+fields:
+  alertId: int, relation(parent=alert)
+  drainPointId: int, relation(parent=drain_point)
+  verifierUserId: String
+  verifierName: String
+  outcome: VerificationOutcome
+  notes: String?
+  verifiedAt: DateTime
+  isSimulated: bool
+indexes:
+  verification_alert_idx:
+    fields: alertId
+  verification_drain_idx:
+    fields: drainPointId
